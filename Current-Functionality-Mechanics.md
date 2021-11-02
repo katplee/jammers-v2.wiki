@@ -1,3 +1,5 @@
+This is what the template currently has
+
 - pickup weapon ability that unlocks
   - melee attack
   - ranged attack
@@ -31,6 +33,7 @@
 
 ### health
 - pool of lava / bubbling acid that currently kills player and removes 1 health, player spawns back to a checkpoint
+- no fall damage
 - spikes on ground will injure player with animation + 1 lost health icon
 - box-looking crates that when walked over: break and fill an empty heart
 
