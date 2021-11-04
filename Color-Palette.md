@@ -1,1 +1,1 @@
-(color palette)[https://lospec.com/palette-list/hamletum]
+[color palette](https://lospec.com/palette-list/hamletum)
