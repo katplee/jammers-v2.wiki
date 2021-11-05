@@ -17,6 +17,7 @@
 # Statistics
 * Player HP: 5
 * Player DMG: 1
+  * Note: Player must become invulnerable for .5 seconds after receiving damage. An animation must be displayed to indicate the player being invulnerable
 
 * Enemy HP: 3
 * Enemy DMG: 1
