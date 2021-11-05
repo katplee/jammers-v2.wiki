@@ -50,6 +50,8 @@ Enemy spawns will be fixed on the level design.
 
 # Mini-bosses
 [Mini Boss Music](https://drive.google.com/file/d/1-4hNXMGcUoZj-e7Lh-ob7kcR8lwEdZ6f/view?usp=sharing)
+
+
 These enemies will appear on the first two levels of the game with the following stats:
 * Stage 1:
    * HP: 10
