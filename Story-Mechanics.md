@@ -56,4 +56,6 @@ These enemies will appear on the first two levels of the game with the following
 
    * Ranged
    * Fast attack. Average of one attack every 2 seconds
-   
+
+* Attack Cycles:
+
