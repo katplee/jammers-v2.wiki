@@ -66,3 +66,5 @@ Boss will create PROJECTILES that shoot upwards from the ground and separate int
 There's a 1 second warning to allow player to react
 
 [epic reference image](https://drive.google.com/file/d/1ee3khnpYnTG6YMfHcqZtW9Y_Rbxcd-Yz/view?usp=sharing)
+
+[[Assets/Sprites/player/Praying_Mantis_-_Idle.png]]
