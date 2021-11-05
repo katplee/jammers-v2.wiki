@@ -62,7 +62,11 @@ Mini boss #1
    * Fast attack. Average of one attack every 2 seconds
 
  * Attack Cycles:
-Boss will create PROJECTILES that shoot upwards from the ground and separate intervals.
+1 .- Boss will create PROJECTILES that shoot upwards from the ground and separate intervals.
 There's a 1 second warning to allow player to react
 
-[epic reference image](https://drive.google.com/file/d/1ee3khnpYnTG6YMfHcqZtW9Y_Rbxcd-Yz/view?usp=sharing)
+[Epic Reference Image](https://drive.google.com/file/d/1ee3khnpYnTG6YMfHcqZtW9Y_Rbxcd-Yz/view?usp=sharing)
+
+2.- Boss will have the orbs appear on random areas of the screen. These will not move, but will damage the player on contact
+
+[Reference 2](https://drive.google.com/file/d/1tjp93MmZSBvZikTy5Qt3hySmCAznO8Bg/view?usp=sharing)
