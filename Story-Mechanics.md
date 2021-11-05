@@ -67,6 +67,7 @@ There's a 1 second warning to allow player to react
 
 [Epic Reference Image](https://drive.google.com/file/d/1ee3khnpYnTG6YMfHcqZtW9Y_Rbxcd-Yz/view?usp=sharing)
 
-2.- Boss will have the orbs appear on random areas of the screen. These will not move, but will damage the player on contact
+2.- Boss will have the orbs appear on random areas of the screen at random intervals with no more than 1s difference between the first and the last. These will not move, but will damage the player on contact. 
+Orbs won't remain on the screen, they will last as long as the animation (fwd and backwards)
 
 [Reference 2](https://drive.google.com/file/d/1tjp93MmZSBvZikTy5Qt3hySmCAznO8Bg/view?usp=sharing)
