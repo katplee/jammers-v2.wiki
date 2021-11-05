@@ -1,20 +1,20 @@
 ### Mechanics:
 
-# Mites:
+# Mites
 * Player can collect "Mites"
 * They are dropped randomly
     * Drops must have a minimum and a max. per level
 * Are used to purchase glitch upgrades
 * Are used to charge up the Glitch Meter faster
 
-# Glitch:
+# Glitch
 * Glitch ability allows players to "glitch" similar to a dash mechanic. 
     * Player is invulnerable during dash
 * Glitch will be upgraded when the player collects X amount of Mites.
     * 1st upgrade: Player will be able to damage enemies within the dash path (2dmg)
     * 2nd upgrade: player will be able to choose between 2 upgrades (TBD)
 
-# Statistics:
+# Statistics
 * Player HP: 5
 * Player DMG: 1
 
@@ -26,3 +26,26 @@ Player can upgrade their dmg dealt on future levels with Mites
 # Movement Speed
 Speed should be fixed, with no acceleration. It has to be faster than slower, but not too fast. This will add an extra layer of skill to the game.
 Acceleration while jumping is TBD
+
+# Enemy Spawns
+There needs to be at least 3 kinds of enemies:
+    * Melee
+    * Ranged
+    * Tank
+
+Base stats will be modified depending on each enemy type:
+* Melee
+   * Damage +0
+   * Hp +0
+
+* Ranged
+   * Damage +0
+   * HP -1
+
+* Tank
+   * Damage +0
+   * HP +2
+
+Enemy spawns will be fixed on the level design.
+
+# 
