@@ -61,4 +61,6 @@ These enemies will appear on the first two levels of the game with the following
    * Fast attack. Average of one attack every 2 seconds
 
 * Attack Cycles:
+Boss will create PROJECTILES that shoot upwards from the ground and separate intervals.
+There's a 1 second warning to allow player to react
 
