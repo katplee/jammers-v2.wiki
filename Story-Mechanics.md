@@ -53,6 +53,7 @@ Enemy spawns will be fixed on the level design.
 
 
 These enemies will appear on the first two levels of the game with the following stats:
+Mini boss #1
 * Stage 1:
    * HP: 10
    * DMG: 1
@@ -60,7 +61,7 @@ These enemies will appear on the first two levels of the game with the following
    * Ranged
    * Fast attack. Average of one attack every 2 seconds
 
-* Attack Cycles:
+ * Attack Cycles:
 Boss will create PROJECTILES that shoot upwards from the ground and separate intervals.
 There's a 1 second warning to allow player to react
 
